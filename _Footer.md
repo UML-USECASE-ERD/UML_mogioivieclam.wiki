@@ -1,1 +1,1 @@
-![]([Imgur](https://i.imgur.com/1s14raP.jpg))
+<a href="https://imgur.com/1s14raP"><img src="https://i.imgur.com/1s14raP.jpg" title="source: imgur.com" /></a>
