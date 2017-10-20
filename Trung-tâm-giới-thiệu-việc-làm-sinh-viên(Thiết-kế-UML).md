@@ -14,3 +14,22 @@ Mặt khác, hệ thống phải có nhiệm vụ kết xuất các báo cáo, d
 
 > thống kê tình hình giới thiệu việc làm trong năm
 
+_**Yêu cầu:**_
+
+* Xây dựng biểu đồ Ca sử dụng (UC) của hệ thống, bao gồm:
+
+* Xác định các tác nhân
+
+* Xác định các UC và đặc tả vắn tắt
+
+* Vẽ biểu đồ UC
+
+**Xây dựng biểu đồ lớp của các lớp thực thể, bao gồm:**
+
+* Xác định các lớp thực thể và các thuộc tính
+
+* Xác định mối quan hệ giữa các lớp thực thể
+
+* Vẽ biểu đồ lớp của các lớp thực thể
+
+* Lập kịch bản và xây dựng biểu đồ tuần tự mức 1 cho ca sử dụng “Nhập phiếu yêu cầu tuyển dụng”
